@@ -1,0 +1,1 @@
+A simple price scraper to track pricing of a product online.
